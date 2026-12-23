@@ -1,0 +1,9 @@
+# Settings for the demo page (streamlit run app.py). Streamlit reads this file by itself.
+
+[client]
+# Hide the Deploy button and the developer menu: the page is shown to people, not developed in.
+toolbarMode = "minimal"
+
+[browser]
+# Do not send usage statistics to Streamlit.
+gatherUsageStats = false

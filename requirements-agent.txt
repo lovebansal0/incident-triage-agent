@@ -1,0 +1,6 @@
+# The LLM agent (triage --llm, eval-agent) and its tests. Developed against this version.
+#
+# With uv instead of pip, add --prerelease=allow: Semantic Kernel 1.48 depends on a
+# pre-release of an Azure package, which pip accepts and uv refuses by default.
+-r requirements.txt
+semantic-kernel==1.48.0

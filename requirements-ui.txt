@@ -1,0 +1,5 @@
+# The demo page (streamlit run app.py). Optional: nothing else in the project needs it.
+#
+# Developed and tested against Streamlit 1.68.0. Older versions were not tried.
+-r requirements.txt
+streamlit>=1.68

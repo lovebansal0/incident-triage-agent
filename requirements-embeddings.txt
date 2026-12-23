@@ -1,0 +1,11 @@
+# Experiment 13 with the local pre-trained model (embed-experiments, default backend).
+# The model's weights ship inside the wordllama package: no download, no key.
+-r requirements.txt
+wordllama==0.4.0.post1
+# wordllama 0.4 uses the tokenizers 0.x interface; 1.0 changed it.
+tokenizers>=0.20,<1
+
+# Optional, not installed by this file:
+#   pip install fastembed      transformer encoders and a cross-encoder (--backend fastembed);
+#                              downloads the model on first use
+#   requirements-agent.txt     API embeddings (--backend openai), with a key in .env

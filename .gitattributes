@@ -1,0 +1,3 @@
+# One line ending on every platform. A test compares the generated dataset with the committed
+# files byte for byte, and Windows would otherwise check them out with different endings.
+* text=auto eol=lf
